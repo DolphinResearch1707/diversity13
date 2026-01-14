@@ -1,0 +1,10 @@
+DIVERSITY<------------------------------------------------Sequestial-KNN(Z3,/*CASES);
+Z3<---------------------------------------------------MaxD(List Subset);REST(SUBSET);
+RETURN Z3;
+MAXD(CASESIN,RETRIEVAL13);
+Z<-------------------CONS(Z3,Z);
+While Set Z3=/=RelativeDiversity;
+SetZ<--------------------------------------Do Next CASE;
+RelativeZ=Relative(Next CASE,z3);
+Then<--------------Next Case;
+Else Return,Rest(SETZ3)
